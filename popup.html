@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OneShot - Queue Player</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>OneShot</h1>
+      <p class="subtitle">Seamless YouTube Queue Player</p>
+    </div>
+
+    <div class="input-section">
+      <textarea id="urlInput" placeholder="Paste YouTube URLs here (one per line)&#10;https://www.youtube.com/watch?v=...&#10;https://youtu.be/..."></textarea>
+      <div class="button-group">
+        <button id="addFromPage" class="secondary-btn">Select from Current Page</button>
+        <button id="clearBtn" class="secondary-btn">Clear</button>
+      </div>
+    </div>
+
+    <div class="queue-section">
+      <div class="queue-header">
+        <h3>Queue (<span id="queueCount">0</span>)</h3>
+        <span id="totalDuration">0:00</span>
+      </div>
+      <div id="queueList" class="queue-list">
+        <div class="empty-state">No videos in queue</div>
+      </div>
+    </div>
+
+    <button id="playBtn" class="primary-btn" disabled>
+      <span class="btn-icon">▶</span> Play as OneShot
+    </button>
+
+    <div class="share-section" id="shareSection" style="display: none;">
+      <div class="share-header">
+        <h3>Share Queue</h3>
+      </div>
+      <div class="share-url">
+        <input type="text" id="shareUrl" readonly>
+        <button id="copyBtn" class="copy-btn">Copy</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

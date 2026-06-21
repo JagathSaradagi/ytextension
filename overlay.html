@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OneShot Player</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="oneshot-overlay" class="oneshot-overlay">
+    <!-- Header -->
+    <div class="oneshot-header">
+      <div class="oneshot-logo">OneShot</div>
+      <div class="oneshot-info">
+        <span id="currentVideoTitle">Loading...</span>
+        <span id="videoProgress">0:00 / 0:00</span>
+      </div>
+      <button id="closeBtn" class="close-btn">×</button>
+    </div>
+
+    <!-- Player Container -->
+    <div class="player-container">
+      <!-- Player 1 (Visible) -->
+      <div id="player1-container" class="player-wrapper active">
+        <div id="player1"></div>
+      </div>
+      
+      <!-- Player 2 (Hidden/Preloading) -->
+      <div id="player2-container" class="player-wrapper">
+        <div id="player2"></div>
+      </div>
+      
+      <!-- Static Frame Overlay for Ads -->
+      <div id="adOverlay" class="ad-overlay" style="display: none;">
+        <img id="adFrame" class="ad-frame" alt="">
+        <div class="ad-message">Skipping ad...</div>
+      </div>
+    </div>
+
+    <!-- Progress Bar -->
+    <div class="progress-container">
+      <div class="progress-bar">
+        <div id="progressFill" class="progress-fill"></div>
+        <input type="range" id="progressSlider" class="progress-slider" min="0" max="100" value="0" step="0.1">
+      </div>
+      <div class="time-display">
+        <span id="currentTime">0:00</span>
+        <span id="totalTime">0:00</span>
+      </div>
+    </div>
+
+    <!-- Controls -->
+    <div class="controls">
+      <button id="prevBtn" class="control-btn" title="Previous (P)">⏮</button>
+      <button id="rewindBtn" class="control-btn" title="Rewind 10s (J)">⏪</button>
+      <button id="playPauseBtn" class="control-btn play-btn" title="Play/Pause (Space)">▶</button>
+      <button id="forwardBtn" class="control-btn" title="Forward 10s (L)">⏩</button>
+      <button id="nextBtn" class="control-btn" title="Next (N)">⏭</button>
+      <button id="speedBtn" class="control-btn" title="Speed (K)">1x</button>
+      <button id="volumeBtn" class="control-btn" title="Mute (M)">🔊</button>
+      <button id="fullscreenBtn" class="control-btn" title="Fullscreen (F)">⛶</button>
+    </div>
+
+    <!-- Queue List -->
+    <div class="queue-panel">
+      <div class="queue-panel-header">
+        <h3>Queue</h3>
+        <button id="toggleQueue" class="toggle-btn">▼</button>
+      </div>
+      <div id="queuePanelList" class="queue-panel-list">
+        <!-- Queue items will be inserted here -->
+      </div>
+    </div>
+
+    <!-- SponsorBlock Status -->
+    <div id="sponsorStatus" class="sponsor-status" style="display: none;">
+      <span id="sponsorMessage">Skipping segment...</span>
+    </div>
+
+    <!-- Share Button -->
+    <button id="shareBtn" class="share-btn">🔗 Share Queue</button>
+  </div>
+
+  <script src="https://www.youtube.com/iframe_api"></script>
+  <script src="content.js"></script>
+</body>
+</html>

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OneShot - Seamless YouTube Queue Player</title>
+  <meta name="description" content="Turn any set of YouTube videos into a single, gapless, ad-minimal playback experience with one progress bar.">
+  <link rel="stylesheet" href="landing.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">OneShot</div>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#install">Install</a>
+        <a href="https://github.com/yourusername/ytextension" target="_blank">GitHub</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Watch YouTube Videos<br><span class="gradient">Without Interruptions</span></h1>
+      <p>Turn any set of YouTube videos into a single, gapless, ad-minimal playback experience with one unified progress bar.</p>
+      <div class="cta-buttons">
+        <a href="#install" class="btn primary">Install Extension</a>
+        <a href="https://github.com/yourusername/ytextension" target="_blank" class="btn secondary">View on GitHub</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="mockup">
+        <div class="mockup-header">
+          <div class="mockup-dots">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="mockup-title">OneShot Player</div>
+        </div>
+        <div class="mockup-body">
+          <div class="mockup-progress">
+            <div class="mockup-progress-bar"></div>
+          </div>
+          <div class="mockup-queue">
+            <div class="queue-item active">Video 1</div>
+            <div class="queue-item">Video 2</div>
+            <div class="queue-item">Video 3</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section id="features" class="features">
+    <div class="container">
+      <h2>Powerful Features</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">⚡</div>
+          <h3>Zero Gap Playback</h3>
+          <p>Dual-player prebuffer technology eliminates the 2-5 second gap between videos. Instant switching at 0.00s.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🚫</div>
+          <h3>Ad Skipping</h3>
+          <p>Auto-skips ads with static-frame overlay. Unskippable ads are sped up to 16x for minimal interruption.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">✂️</div>
+          <h3>SponsorBlock</h3>
+          <p>Integrated SponsorBlock API auto-skips sponsors, intros, outros, and self-promotion segments.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📊</div>
+          <h3>Unified Progress</h3>
+          <p>Single timeline showing progress across your entire queue. "27:32 / 1:12:05 total" at a glance.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔗</div>
+          <h3>Shareable Queues</h3>
+          <p>Generate shareable URLs for your queue. Friends get the same seamless experience without uploads.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">⌨️</div>
+          <h3>Keyboard Control</h3>
+          <p>Full keyboard shortcuts: Space, J, L, K, P, N, M, F for complete control without touching the mouse.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how-it-works" class="how-it-works">
+    <div class="container">
+      <h2>How It Works</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <div class="step-content">
+            <h3>Add Videos</h3>
+            <p>Paste YouTube URLs or select videos from the current page with checkboxes.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <h3>Click Play</h3>
+            <p>Click "Play as OneShot" to launch the seamless player overlay.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <div class="step-content">
+            <h3>Enjoy</h3>
+            <p>Watch your videos gapless with unified progress, auto-skipped ads and sponsors.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="install" class="install">
+    <div class="container">
+      <h2>Install OneShot</h2>
+      <div class="install-options">
+        <div class="install-card">
+          <h3>Chrome Web Store</h3>
+          <p>Install directly from the Chrome Web Store (coming soon)</p>
+          <button class="btn primary" disabled>Coming Soon</button>
+        </div>
+        <div class="install-card">
+          <h3>Manual Install</h3>
+          <p>Download and install the extension manually</p>
+          <a href="https://github.com/yourusername/ytextension/archive/refs/heads/main.zip" class="btn secondary">Download ZIP</a>
+        </div>
+        <div class="install-card">
+          <h3>From Source</h3>
+          <p>Clone the repository and build from source</p>
+          <a href="https://github.com/yourusername/ytextension" target="_blank" class="btn secondary">View on GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="comparison">
+    <div class="container">
+      <h2>Why OneShot?</h2>
+      <div class="comparison-table">
+        <table>
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>YouTube Playlists</th>
+              <th>OneShot</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Gap between videos</td>
+              <td>2-5 seconds</td>
+              <td>0 seconds ⚡</td>
+            </tr>
+            <tr>
+              <td>Ads between videos</td>
+              <td>Yes</td>
+              <td>Auto-skipped 🚫</td>
+            </tr>
+            <tr>
+              <td>Sponsor/intro skipping</td>
+              <td>No</td>
+              <td>Yes ✂️</td>
+            </tr>
+            <tr>
+              <td>Unified progress bar</td>
+              <td>No</td>
+              <td>Yes 📊</td>
+            </tr>
+            <tr>
+              <td>Shareable as single link</td>
+              <td>No</td>
+              <td>Yes 🔗</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>OneShot</h3>
+          <p>Seamless YouTube Queue Player</p>
+        </div>
+        <div class="footer-section">
+          <h3>Links</h3>
+          <a href="https://github.com/yourusername/ytextension" target="_blank">GitHub</a>
+          <a href="https://chrome.google.com/webstore" target="_blank">Chrome Web Store</a>
+        </div>
+        <div class="footer-section">
+          <h3>Legal</h3>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 OneShot. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="landing.js"></script>
+</body>
+</html>

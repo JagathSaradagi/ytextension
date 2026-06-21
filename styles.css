@@ -1,0 +1,370 @@
+/* OneShot Overlay Styles */
+.oneshot-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: #000;
+  z-index: 2147483647;
+  display: flex;
+  flex-direction: column;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.oneshot-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+  background: rgba(26, 26, 26, 0.95);
+  border-bottom: 1px solid #333;
+}
+
+.oneshot-logo {
+  font-size: 20px;
+  font-weight: 700;
+  background: linear-gradient(135deg, #ff0000, #ff6b6b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.oneshot-info {
+  flex: 1;
+  margin: 0 20px;
+  text-align: center;
+}
+
+.oneshot-info span {
+  display: block;
+}
+
+#currentVideoTitle {
+  font-size: 14px;
+  font-weight: 500;
+  color: #fff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#videoProgress {
+  font-size: 12px;
+  color: #888;
+  margin-top: 2px;
+}
+
+.close-btn {
+  width: 32px;
+  height: 32px;
+  background: rgba(255, 0, 0, 0.2);
+  border: none;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 24px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.close-btn:hover {
+  background: rgba(255, 0, 0, 0.4);
+}
+
+.player-container {
+  flex: 1;
+  position: relative;
+  background: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.player-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 0s;
+  pointer-events: none;
+}
+
+.player-wrapper.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.player-wrapper iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.ad-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+.ad-frame {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.ad-message {
+  position: absolute;
+  bottom: 100px;
+  background: rgba(0, 0, 0, 0.8);
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.progress-container {
+  padding: 0 20px;
+  background: rgba(26, 26, 26, 0.95);
+}
+
+.progress-bar {
+  position: relative;
+  height: 8px;
+  background: #333;
+  border-radius: 4px;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.progress-fill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  background: linear-gradient(90deg, #ff0000, #ff6b6b);
+  border-radius: 4px;
+  width: 0%;
+  transition: width 0.1s linear;
+}
+
+.progress-slider {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+  margin: 0;
+}
+
+.time-display {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #888;
+  margin-bottom: 8px;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 20px;
+  background: rgba(26, 26, 26, 0.95);
+  border-top: 1px solid #333;
+}
+
+.control-btn {
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 18px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.control-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.play-btn {
+  width: 56px;
+  height: 56px;
+  font-size: 24px;
+  background: linear-gradient(135deg, #ff0000, #ff4444);
+}
+
+.play-btn:hover {
+  transform: scale(1.05);
+}
+
+.queue-panel {
+  position: absolute;
+  right: 0;
+  top: 60px;
+  width: 320px;
+  max-height: calc(100vh - 200px);
+  background: rgba(26, 26, 26, 0.95);
+  border-left: 1px solid #333;
+  transform: translateX(100%);
+  transition: transform 0.3s ease;
+}
+
+.queue-panel.open {
+  transform: translateX(0);
+}
+
+.queue-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-bottom: 1px solid #333;
+}
+
+.queue-panel-header h3 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.toggle-btn {
+  background: none;
+  border: none;
+  color: #888;
+  font-size: 16px;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.toggle-btn:hover {
+  color: #fff;
+}
+
+.queue-panel-list {
+  overflow-y: auto;
+  max-height: calc(100vh - 280px);
+}
+
+.queue-panel-item {
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+  border-bottom: 1px solid #333;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.queue-panel-item:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.queue-panel-item.active {
+  background: rgba(255, 0, 0, 0.1);
+  border-left: 3px solid #ff0000;
+}
+
+.queue-panel-item-number {
+  width: 24px;
+  height: 24px;
+  background: #333;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 600;
+  margin-right: 12px;
+  flex-shrink: 0;
+}
+
+.queue-panel-item.active .queue-panel-item-number {
+  background: #ff0000;
+}
+
+.queue-panel-item-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.queue-panel-item-title {
+  font-size: 13px;
+  font-weight: 500;
+  color: #fff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 2px;
+}
+
+.queue-panel-item-duration {
+  font-size: 11px;
+  color: #888;
+}
+
+.sponsor-status {
+  position: absolute;
+  top: 80px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(255, 165, 0, 0.9);
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+  z-index: 100;
+}
+
+.share-btn {
+  position: absolute;
+  bottom: 100px;
+  right: 20px;
+  padding: 12px 20px;
+  background: linear-gradient(135deg, #ff0000, #ff4444);
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  z-index: 100;
+}
+
+.share-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 0, 0, 0.3);
+}
+
+/* Scrollbar Styles */
+.queue-panel-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.queue-panel-list::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+.queue-panel-list::-webkit-scrollbar-thumb {
+  background: #444;
+  border-radius: 3px;
+}
+
+.queue-panel-list::-webkit-scrollbar-thumb:hover {
+  background: #666;
+}
